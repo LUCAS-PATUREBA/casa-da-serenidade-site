@@ -89,14 +89,19 @@ details p{margin:0 0 16px}
 footer{align-items:center;font-size:15px;padding-block:26px;display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
 footer p{margin:0}
 
+.ajuda{grid-template-columns:repeat(3,1fr)}
+
+nav a{white-space:nowrap}
+@media(max-width:1280px){nav{gap:16px}}
+@media(max-width:1220px){nav{display:none}header .bt{margin-left:auto}}
 @media(max-width:900px){
  nav{display:none}header{gap:14px}header .bt{margin-left:auto}
  .fatos,ol.passos{grid-template-columns:1fr 1fr}
- .dias{grid-template-columns:1fr 1fr}
+ .dias,.ajuda{grid-template-columns:1fr 1fr}
  .fotos{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
 }
 @media(max-width:680px){
- .hero,.duas,.aviso,ol.passos,.dias{grid-template-columns:1fr}
+ .hero,.duas,.aviso,ol.passos,.dias,.ajuda{grid-template-columns:1fr}
  .hero>div{padding:36px 18px}.hero img{min-height:0;height:300px}
  .fases div:nth-child(n){width:100%}
  .fotos{grid-auto-rows:150px}.mapa{height:320px}
@@ -109,7 +114,7 @@ footer p{margin:0}
 <header>
   <a class="marca" href="#topo"><img src="img/logo.png" width="480" height="480" style="height:auto" alt=""><span>Casa da Serenidade</span></a>
   <nav aria-label="Principal">
-    <a href="#ingresso">Como entrar</a><a href="#tratamento">Tratamento</a><a href="#lugar">O lugar</a><a href="#familia">Família</a><a href="#duvidas">Dúvidas</a><a href="#chegar">Como chegar</a>
+    <a href="#ingresso">Como entrar</a><a href="#tratamento">Tratamento</a><a href="#lugar">O lugar</a><a href="#familia">Família</a><a href="#ajudar">Como ajudar</a><a href="#duvidas">Dúvidas</a><a href="#chegar">Como chegar</a>
   </nav>
   <a class="bt" href="https://wa.me/5534998976204" target="_blank" rel="noopener">WhatsApp</a>
 </header>
@@ -211,6 +216,18 @@ footer p{margin:0}
   <img loading="lazy" src="img/piscina.jpg" width="960" height="541" alt="Piscina cercada de palmeiras e bancos">
 </div></section>
 
+<section class="terra" id="ajudar"><div class="wrap">
+  <h2>Como ajudar</h2>
+  <p>A Casa da Serenidade é uma associação sem fins lucrativos. Cada apoio ajuda a manter o dia a dia de quem está em tratamento.</p>
+  <div class="dias ajuda">
+    <div><h3>Doe alimentos e materiais</h3><p>As necessidades mudam de um mês para o outro. Antes de trazer, pergunte o que a Casa precisa hoje.</p></div>
+    <div><h3>Ofereça tempo ou conhecimento</h3><p>Conte o que você sabe fazer. A equipe avalia como encaixar na rotina.</p></div>
+    <div><h3>Seja uma empresa parceira</h3><p>Sua empresa pode apoiar com produtos, serviços ou projetos. Fale com a equipe para combinar a melhor forma.</p></div>
+  </div>
+  <p style="margin-top:28px"><a class="bt sol" href="https://wa.me/5534998976204?text=Ol%C3%A1!%20Quero%20ajudar%20a%20Casa%20da%20Serenidade." target="_blank" rel="noopener">Quero ajudar</a></p>
+  <p>Combine a entrega ou a visita por telefone antes de vir.</p>
+</div></section>
+
 <section class="wrap" id="duvidas">
   <h2>Dúvidas comuns</h2>
   <div style="margin-top:20px">
@@ -225,7 +242,7 @@ footer p{margin:0}
 <section class="verde" id="chegar"><div class="wrap duas">
   <div>
     <h2>Como chegar</h2>
-    <p>Estrada da Mata dos Fernandes, km 8, s/n<br>Arraial dos Afonsos, zona rural<br>Patos de Minas, MG</p>
+    <p>Estrada do Arraial dos Afonsos, km 8<br>Zona rural<br>Patos de Minas, MG</p>
     <p>Combine a visita por telefone antes de vir.</p>
     <p style="margin-top:24px"><a class="bt" href="https://www.google.com/maps/dir/?api=1&amp;destination=-18.5540986,-46.4166481" target="_blank" rel="noopener">Traçar rota no Google Maps</a></p>
   </div>
@@ -241,7 +258,7 @@ footer p{margin:0}
     </p>
     <p><a class="bt sol" href="https://wa.me/5534998976204" target="_blank" rel="noopener">Chamar no WhatsApp</a></p>
     <p class="mail"><a href="mailto:casadaserenidadepatosdeminas@hotmail.com">casadaserenidadepatosdeminas@hotmail.com</a></p>
-    <p>Estrada da Mata dos Fernandes, km 8, s/n<br>Arraial dos Afonsos, zona rural<br>Patos de Minas, MG</p>
+    <p>Estrada do Arraial dos Afonsos, km 8<br>Zona rural<br>Patos de Minas, MG</p>
     <p>Combine a visita por telefone antes de vir.</p>
   </div>
   <div class="sos">
